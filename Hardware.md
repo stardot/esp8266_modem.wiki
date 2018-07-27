@@ -16,7 +16,7 @@
 | SW1 | SMD Switch | Panasonic EVPAA | 756-1644 |
 
 My preferred build order:
-1. MAX323.  
+1. MAX3237.  
 2. Check for shorts between the pins on the LM1117 with a multimeter.
 3. LM1117.
 4. Ceramic capacitors.
