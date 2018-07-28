@@ -20,11 +20,12 @@ The board behaves as a generic ESP8266 device. Set the programming parameters in
 >Port: -> choose the right serial port<br/>
 
 You need to program via a 3.3V TTL serial-USB cable which provides RTS and DTR signals along with TX and RX.  Connect the TTL-serial adaptor directly:
-TX-TX
-RX-RX
-RTS-RTS
-DTR-DTR
-GND-GND
+
+TX-TX<br/>
+RX-RX<br/>
+RTS-RTS<br/>
+DTR-DTR<br/>
+GND-GND<br/>
 
 The FreeFi-232 must be powered up during programming either via the 5V power jumper (observe polarity!) or Micro-USB.
 
