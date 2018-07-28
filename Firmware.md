@@ -5,19 +5,19 @@ https://arduino-esp8266.readthedocs.io/en/latest/installing.html
 
 The board behaves as a generic ESP8266 device. Set the programming parameters in the tools menu as follows:
 
->Board: "Generic ESP8266 Module">Flash Mode: "QIO"
->Flash Size: "4M (1M SPIFFS)"
->Debug port: "Disabled"
->Debug Level: "None"
->IwIP Variant: "v2 Lower Memory"
->Reset Method: "ck"
->Crystal Frequency: "26 MHz"
->Flash Frequency: "40MHz"
->CPU Frequency: "80MHz"
->Builtin Led: "2"
->Upload Speed: "115200"
->Erase Flash: "Only Sketch"
->Port: -> choose the right serial port
+>Board: "Generic ESP8266 Module">Flash Mode: "QIO"<br/>
+>Flash Size: "4M (1M SPIFFS)"<br/>
+>Debug port: "Disabled"<br/>
+>Debug Level: "None"<br/>
+>IwIP Variant: "v2 Lower Memory"<br/>
+>Reset Method: "ck"<br/>
+>Crystal Frequency: "26 MHz"<br/>
+>Flash Frequency: "40MHz"<br/>
+>CPU Frequency: "80MHz"<br/>
+>Builtin Led: "2"<br/>
+>Upload Speed: "115200"<br/>
+>Erase Flash: "Only Sketch"<br/>
+>Port: -> choose the right serial port<br/>
 
 You need to program via a 3.3V TTL serial-USB cable which provides RTS and DTR signals along with TX and RX.  Connect the TTL-serial adaptor directly:
 TX-TX
